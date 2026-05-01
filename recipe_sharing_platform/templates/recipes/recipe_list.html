@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Recipes</h2>
+
+<form method = "get">
+    <input type = "text" name = "q" placeholder = "Search recipes">
+    <button type = "submit">Search</button>
+</form>
+
+<a href = "/recipes/create/"> Create Recipe</a>
+
+<hr>
+
+{% for recipe in recipes %}
+    <div class = "card">
+        <h3>{{ recipe.title }}</h3>
+        <p>{{ recipe.description }}</p>
+        <a href = " /recipes/{{ recipe.id }}/">Views</a>
+    </div>
+
+{% endfor %}
+
+{% endblock %}

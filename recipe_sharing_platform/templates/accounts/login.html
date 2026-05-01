@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class = "card">
+   <h2><i class = "fa fa-sign-in-alt"></i>Login</h2>
+
+   <form method = "post">
+       {% csrf token %}
+       {{form.as_p }}
+
+       <button type "submit">Login</button>
+
+    </form>
+</div>
+
+{% endblock %}

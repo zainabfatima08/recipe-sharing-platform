@@ -1,0 +1,16 @@
+{% extends 'base.html %}
+
+{% block content %}
+
+<div class = "card">
+    <h2>Delete Recipe</h2>
+
+    <p>Are you sure you want to delete "{{ recipe.title }}"?</p>
+
+    <form method = "post">
+        {% csrf_token %}
+        <button type = "submit">Yes Delete</button>
+    </form>
+</div>
+
+{% endblock %}

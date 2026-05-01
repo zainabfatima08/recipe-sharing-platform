@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class = "card">
+  <h2>{{ recipe.title }}</h2>
+
+  <p>{{recipe.instructions }}</p>
+
+  <hr>
+
+  <h3>Nutrition</h3>
+  <p>Calories : {{ nutrition.calories }}</p>
+  <p>Protein : {{nutrition.protein }}</p>
+  <p>Carbs : {{ nutrition.carbs }}</p>
+  <p>Fats : {{ nutrition.fat }}</p>
+
+  <a href = "/recipes/{{ recipe.id }}/delete/">Delete</a>
+</div>
+
+{% endblock %}

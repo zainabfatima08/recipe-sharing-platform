@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2><i class = "fa fa-calendar"></i>Meal Planner</h2>
+
+<a href = "/planner/add/">Add Plan</a>
+<a href = "/planner/shopping/">View Shopping List</a>
+
+<hr>
+
+{% for plan in plans %}
+    <div class = "card">
+        <p><strong>Date:</strong>{{ plan.date }}</p>
+        <p><strong>Recipe:</strong>{{ plan.recipe.title }}</p>
+    </div>
+{% end for %}
+
+{% end block %}
+

@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2><i class = "fa fa-carrot"></i>Ingredients</h2>
+
+<a href = "/ingredients/create/">Add Ingredients</a>
+
+<hr>
+
+{% for ingredient in ingredients %}
+    <div class = "card">
+        <h3>{{ ingredient.name }}</h3>
+        <p>Calories : {{ ingredient.calories_per_100g }}</p>
+    </div>
+{% end for %}
+
+{% endblock %}

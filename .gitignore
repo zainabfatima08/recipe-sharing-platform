@@ -1,0 +1,44 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Django stuff
+db.sqlite3
+*.log
+
+# Media files (user uploads)
+media/
+
+# Environment variables
+.env
+.env.local
+
+# Django migrations (optional: usually NOT ignored, but safe for beginner projects)
+# */migrations/*.pyc
+# */migrations/__pycache__/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Static files (if collected)
+staticfiles/
+
+# Coverage reports
+htmlcov/
+.coverage
+
+# Node (if you ever add frontend tools later)
+node_modules/

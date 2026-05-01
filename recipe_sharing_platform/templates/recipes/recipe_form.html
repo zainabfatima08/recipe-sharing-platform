@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="card">
+    <h2><i class="fa fa-plus"></i> Create Recipe</h2>
+
+    <form method="post">
+        {% csrf_token %}
+
+        <!-- Title -->
+        <div>
+            <label>Title</label><br>
+            {{ form.title }}
+        </div>
+
+        <br>
+
+        <!-- Description -->
+        <div>
+            <label>Description</label><br>
+            {{ form.description }}
+        </div>
+
+        <br>
+
+        <!-- Instructions -->
+        <div>
+            <label>Instructions</label><br>
+            {{ form.instructions }}
+        </div>
+
+        <br>
+
+        <button type="submit">
+            <i class="fa fa-save"></i> Save Recipe
+        </button>
+    </form>
+</div>
+
+{% endblock %}
